@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bike Rent- Home</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome CSS -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+        }
+        .navbar {
+            padding: 0.5rem 1rem;
+            background: linear-gradient(90deg, rgba(0,0,0,1) 0%, rgba(0,123,255,1) 100%);
+            box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+            z-index: 1000;
+        }
+        .navbar-brand {
+            font-size: 1.8rem;
+            font-weight: bold;
+            color: #f8f9fa;
+        }
+        .navbar-nav .nav-link {
+            font-size: 1.1rem;
+            padding: 0.5rem 1.5rem;
+            color: #f8f9fa;
+            transition: color 0.3s, background-color 0.3s;
+        }
+        .navbar-nav .nav-link:hover {
+            color: #ffdd57;
+            background-color: rgba(0, 0, 0, 0.2);
+            border-radius: 4px;
+        }
+        .jumbotron {
+            background-image: url('https://source.unsplash.com/1600x900/?mountain,cycling');
+            background-size: cover;
+            background-position: center;
+            height: 80vh;
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            overflow: hidden;
+        }
+        .jumbotron .container {
+            background: rgba(0, 0, 0, 0.6);
+            padding: 40px;
+            border-radius: 10px;
+            text-align: center;
+        }
+        .jumbotron h1 {
+            font-size: 4.5rem;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.6);
+        }
+        .jumbotron p {
+            font-size: 1.4rem;
+            margin-bottom: 30px;
+        }
+        .jumbotron .btn {
+            background-color: #ffdd57;
+            color: #333;
+            font-weight: bold;
+            padding: 15px 30px;
+            font-size: 1.5rem;
+            border-radius: 30px;
+            transition: background-color 0.3s, transform 0.3s;
+        }
+        .jumbotron .btn:hover {
+            background-color: #ffc107;
+            transform: scale(1.05);
+        }
+        .carousel-section {
+            padding: 60px 0;
+        }
+        .carousel-item img {
+            width: 100%;
+            height: auto;
+        }
+        .attractive-points {
+            padding: 20px;
+        }
+        .attractive-points h2 {
+            margin-bottom: 20px;
+            font-size: 2rem;
+            color: #007bff;
+        }
+        .point {
+            margin-bottom: 20px;
+        }
+        .point i {
+            font-size: 2rem;
+            color: #007bff;
+            margin-right: 10px;
+        }
+        .point h3 {
+            margin: 10px 0;
+            font-size: 1.5rem;
+            color: #343a40;
+        }
+        .point p {
+            color: #6c757d;
+        }
+        .features {
+            background-color: #f8f9fa;
+            padding: 50px 0;
+        }
+        .features h2 {
+            font-size: 2.5rem;
+            margin-bottom: 30px;
+            color: #343a40;
+        }
+        .features .feature-item {
+            background-color: #ffffff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+            text-align: center;
+        }
+        .features .feature-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+        }
+        .features .feature-item i {
+            font-size: 3rem;
+            color: #28a745;
+            margin-bottom: 20px;
+        }
+        .features .feature-item h3 {
+            font-size: 1.75rem;
+            margin-bottom: 15px;
+            color: #343a40;
+        }
+        .features .feature-item p {
+            font-size: 1.125rem;
+            color: #6c757d;
+        }
+        .info_section {
+    padding: 50px 0;
+    background-color: #007bff;
+    color: #fff; /* Set text color to white */
+}
+
+.info_section h4 {
+    color: #fff; /* Ensure section headers are white */
+}
+
+.info_section ul li a {
+    color: #fff; /* Set link color to white */
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.info_section ul li a:hover {
+    color: #ffdd57; /* Change color on hover if needed */
+}
+
+        footer {
+            background-color: #007bff;
+            color: #fff;
+            text-align: center;
+            padding: 20px 0;
+        }
+        footer p {
+            margin: 0;
+            font-size: 1rem;
+        }
+        .carousel-control-prev, .carousel-control-next {
+            width: 5%;
+        }
+        .carousel-control-prev-icon, .carousel-control-next-icon {
+            background-color: #ffffff;
+            border-radius: 50%;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">
+                <img src="images/AD1.png" alt="Adventure Drive Logo" style="height: 40px; margin-right: 10px;">
+                BIKE RENTAL
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contactus.html">Contact Us</a></li>
+                    <li class="nav-item"><a class="nav-link" href="bike_Details_Page.php">Our Bikes</a></li>
+                    <div class="dropdown">
+                        <button type="button" class="btn btn-primary dropdown-toggle" data-bs-toggle="dropdown">
+                            Login
+                        </button>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="user_login.html">User Login</a></li>
+                            <li><a class="dropdown-item" href="admin_login.html">Admin Login</a></li>
+                        </ul>
+                    </div>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="jumbotron text-center">
+        <div class="container">
+            <h1 class="display-3">BIKE RENTAL</h1>
+            <p class="lead">Book your next bike for a trip</p>
+            <a href="login.php" class="btn btn-warning btn-lg mt-4 px-5 py-3">Start Your Trip</a>
+        </div>
+    </div>
+
+    <section class="carousel-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6">
+                    <div id="bikeCarousel" class="carousel slide">
+                        <div class="carousel-inner">
+                            <div class="carousel-item active">
+                                <img src="uploads\Ninja_400.jpg" class="d-block w-100" alt="Bike Image 1">
+                            </div>
+                            <div class="carousel-item">
+                                <img src="uploads\2" class="d-block w-100" alt="Bike Image 2">
+                            </div>
+                            <div class="carousel-item">
+                                <img src="uploads\3" class="d-block w-100" alt="Bike Image 3">
+                            </div>
+                        </div>
+                        <button class="carousel-control-prev" type="button" data-bs-target="#bikeCarousel" data-bs-slide="prev">
+                            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                            <span class="visually-hidden">Previous</span>
+                        </button>
+                        <button class="carousel-control-next" type="button" data-bs-target="#bikeCarousel" data-bs-slide="next">
+                            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                            <span class="visually-hidden">Next</span>
+                        </button>
+                    </div>
+                </div>
+                <div class="col-md-6 attractive-points">
+                    <h2>Why Choose Us ?</h2>
+                    <div class="point">
+                        <i class="fas fa-bicycle"></i>
+                        <h3>High Quality Bikes</h3>
+                        <p>We offer a range of bikes crafted with precision and quality materials.</p>
+                    </div>
+                    <div class="point">
+                        <i class="fas fa-cogs"></i>
+                        <h3>Expert Repairs</h3>
+                        <p>Our skilled technicians ensure your bike remains in top condition.</p>
+                    </div>
+                    <div class="point">
+                        <i class="fas fa-truck"></i>
+                        <h3>Fast Delivery</h3>
+                        <p>We deliver your bikes swiftly and safely to your doorstep.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="features text-center bg-light py-5">
+        <div class="container">
+            <h2 class="display-4 mb-4">What Sets Us Apart</h2>
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <div class="feature-item">
+                        <i class="fas fa-cogs fa-3x mb-3"></i>
+                        <h3 class="h4 mb-3">Customizable Options</h3>
+                        <p>Personalize your bike with our range of custom parts and accessories.</p>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="feature-item">
+                        <i class="fas fa-award fa-3x mb-3"></i>
+                        <h3 class="h4 mb-3">Award-Winning Service</h3>
+                        <p>Our dedicated team has been recognized for exceptional customer service.</p>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="feature-item">
+                        <i class="fas fa-globe fa-3x mb-3"></i>
+                        <h3 class="h4 mb-3">Global Reach</h3>
+                        <p>We ship worldwide, bringing our top-notch bikes and gear to cycling enthusiasts globally.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="info_section">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Press</a></li>
+                        <li><a href="#">Investor Relations</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4">
+                    <h4>Customer Service</h4>
+                    <ul>
+                        <li><a href="contactus.html">Contact Us</a></li>
+                        <li><a href="#">Returns</a></li>
+                        <li><a href="#">Shipping Info</a></li>
+                        <li><a href="#">FAQs</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4">
+                    <h4>Follow Us</h4>
+                    <ul>
+                        <li><a href="#"><i class="fab fa-facebook-f"></i> Facebook</a></li>
+                        <li><a href="#"><i class="fab fa-twitter"></i> Twitter</a></li>
+                        <li><a href="#"><i class="fab fa-instagram"></i> Instagram</a></li>
+                        <li><a href="#"><i class="fab fa-youtube"></i> YouTube</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 BEST BIKES FOR A RENT</p>
+    </footer>
+
+    <!-- Bootstrap JS and dependencies -->
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.6/dist/umd/popper.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.min.js"></script>
+</body>
+</html>
